@@ -1,0 +1,70 @@
+Welcome to the HaloOglasi wiki!
+
+## Introduction
+This project is created as pet project for testing purpose. The main goal was to write test scenarios which test Halo Oglasi web page.
+For this is used Java, TestNG and Selenium.
+
+## Coverage
+<br /><ul style="list-style: none; margin: 0.3em 0px 0px 1.6em; padding: 0px; color: rgb(32, 33, 34); font-family: sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="margin-bottom: 0.1em;"><b><i>HomePage</b></i> covered test scenarios:</li></ul>
+
+
+TC #|TC name | Test steps | Expected result
+-- | -- | -- | --
+1.| Cookie Info is Displayed| 1. Navigate to HaloOglasi home page <br />2. Observe header| Verify cookie text is displayed <br />Verify `U redu` button is displayed
+2.| Proper Cookie text is displayed | 1. Navigate to HaloOglasi home page <br />2. Observe cookie text| Verify displayed displayed cookie text is following:<br /> `U sistemu je već registrovan korisnik sa nekim` <br />`od jedinstvenih podataka koje ste uneli tokom registracije!` <br /> `Koristite nalog koji ste već kreirali ili` <br />`zatražite zahtev za reaktivaciju istog.`
+3.| Accept cookies | 1. Navigate to HaloOglasi home page <br />2. Click `U redu` button| Verify cookie text nor button is not displayed on screen anymore.
+4.| Left header menu can be expanded | 1. Navigate to HaloOglasi home page <br />2. Click `LFM` button | Verify left header menu is expanded
+5.| Search | 1. Navigate to HaloOglasi home page <br />2. Click on `Search` field <br />3. Enter some search term <br />4. Click on `search` button <br />5. Observe displayed search item results <br />6. Observe displayed numeric search result number | Verify displayed search item number is the same as numeric search number result 
+6.| Login Icon redirects to Login Page | 1. Navigate to HaloOglasi home page <br />2. Click `Login` icon| Verify user is redirected to Login Page
+7.| PostAd Icon redirects to PostAd Page | 1. Navigate to HaloOglasi home page <br />2. Click `PostAd` icon| Verify user is redirected to PostAd Page
+
+<br /><ul style="list-style: none; margin: 0.3em 0px 0px 1.6em; padding: 0px; color: rgb(32, 33, 34); font-family: sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="margin-bottom: 0.1em;"><b><i>LoginPage</b></i> covered test scenarios:</li></ul>
+
+
+TC #|TC name | Test steps | Expected result
+-- | -- | -- | --
+1.| User is able to navigate to Login Page | 1. Navigate to HaloOglasi home page <br />2. Click `Login` icon| Verify user is redirected to Login Page <br /> Verify login container is displayed properly.
+2.| Labels are properly displayed | 1. Navigate to HaloOglasi home page <br />2. Observe title <br />3. Observe username field label <br />4. Observe password field label <br />5. Observe label next to checkbox <br />6. Observe link text for forgot password| Verify user is redirected to Login Page <br /> Verify following labels are displayed: <br /> - title is `Ulogujte se` <br /> - label for login field is `E-mail ili korisničko ime` <br />- label for password field is `Lozinka` <br />- label next to checkbox is `Ostavi me ulogovanog` <br />- link text for forgot password `Zaboravili ste lozinku?`
+3.| Valid login | 1. Navigate to HaloOglasi home page <br />2. Click `Login` icon <br />3. Provide email of registered user <br />4. Provide password of registered user <br />5. Click on `Login` button | Verify user is successfully login. and  redirected to MyProfile Page
+4.| Invalid login - wrong email| 1. Navigate to HaloOglasi home page <br />2. Click `Login` icon <br />3. Provide email of unregistered user <br />4. Provide password <br />5. Click on `Login` button | Verify following error message is displayed:<br />`Neispravno korisničko ime ili lozinka.` <br />`Nepopunjena obavezna polja i nepravilno popunjena` <br />`polja označena su crvenom bojom.`
+5.| Invalid login - wrong password| 1. Navigate to HaloOglasi home page <br />2. Click `Login` icon <br />3. Provide email of registrered user <br />4. Provide wrong password <br />5. Click on `Login` button | Verify following error message is displayed:<br />`Neispravno korisničko ime ili lozinka.` <br />`Nepopunjena obavezna polja i nepravilno popunjena` <br />`polja označena su crvenom bojom.`
+6.| Login with Google| 1. Navigate to HaloOglasi home page <br />2. Click `Login` icon <br />3. Click on `Google` login button | Verify user is redirected to Google auth page
+6.| Login with Facebook| 1. Navigate to HaloOglasi home page <br />2. Click `Login` icon <br />3. Click on `Facebook` login button | Verify user is redirected to Facebook auth page
+
+<br /><ul style="list-style: none; margin: 0.3em 0px 0px 1.6em; padding: 0px; color: rgb(32, 33, 34); font-family: sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="margin-bottom: 0.1em;"><b><i>RegistrationPage</b></i> covered test scenarios:</li></ul>
+
+
+TC #|TC name | Test steps | Expected result
+-- | -- | -- | --
+1.| User is able to navigate to Registration Page| 1. Navigate to HaloOglasi home page <br />2. Click `Login` icon <br />3. Click on registration link| Verify user is redirected to Registration Page 
+2.| Registration container is displayed|1. Navigate to HaloOglasi home page <br />2. Click `Login` icon <br />3. Click on registration link| Verify registration container is displayed properly 
+3.| Labels are properly displayed |1. Navigate to HaloOglasi home page <br /> 2. Click `Login` icon <br />3. Click on registration link <br />4. Observe title <br />5. Observe username field label <br />6. Observe email field label <br />7. Observe password field label <br />8. Observe confirmation password field label<br />9. Observe text next to allow sending news<br />10. Observe text next to has agreed to send financial receipt by email checkbox | Verify user is redirected to Login Page <br /> Verify following labels are displayed: <br /> - title is `Registracija` <br /> - label for username field is `Korisničko ime` <br />- label for email field is `Email` <br />- label for password field is `Lozinka` <br />- label for confirm password field is `Ponovi lozinku` <br />- label next to checkbox is `Želim da primam obaveštenja i vesti` <br />- label next to checkbox is `Saglasan sam da fiskalne račune dobijam elektronskim putem na mejl adresu navedenu u nalogu` <br />
+4.| Person radio button is selected by default | 1. Navigate to HaloOglasi home page <br />2. Click `Login` icon <br />3. Click on registration link</br> Observe radio button | Verify `Person` radio button is selected by default
+5.| Existing user username is provided | 1. User is on registration Page <br/> 2. In username field enter username of existing user <br/> 3. Enter unregistered email value <br />4. Enter valid password <br/> 5. Enter valid confirmation password <br /> 6. Check has agreed to send financial receipt checkbox <br /> 7. Click on `Register` button| Verify following error message is displayed: <br/>`U sistemu je već registrovan korisnik sa nekim od jedinstvenih`<br /> `podataka koje ste uneli tokom registracije!` <br />`Koristite nalog koji ste već kreirali` <br /> `ili zatražite zahtev za reaktivaciju istog.`
+6.| Existing user email is provided | 1. User is on registration Page <br/> 2. Provide username of unregistered user <br/> 3. Enter registered email value <br />4. Enter valid password <br /> 5. Enter valid confirmation password <br /> 6. Check has agreed to send financial receipt checkbox <br /> 7. Click on `Register` button| Verify following error message is displayed: <br/>`U sistemu je već registrovan korisnik sa nekim od jedinstvenih`<br /> `podataka koje ste uneli tokom registracije!` <br />`Koristite nalog koji ste već kreirali` <br /> `ili zatražite zahtev za reaktivaciju istog.`
+7.| Empty value for username is provided | 1. User is on registration Page <br/> 2. In username field enter empty value <br/> 3. Enter unregistered email value <br />4. Enter valid password <br />5. Enter valid confirmation password <br /> 6. Check has agreed to send financial receipt checkbox <br /> 7. Click on `Register` button| Verify following error message is displayed: <br/>`- "Korisničko ime" je obavezan podatak`
+8.| Empty value for email is provided | 1. User is on registration Page <br/> 2. Provide username of unregistered user <br/> 3. Enter empty  email value <br />4. Enter valid password <br />5. Enter valid confirmation password <br/> 6. Check has agreed to send financial receipt checkbox <br /> 7. Click on `Register` button| Verify following error message is displayed: <br/>`- "Email" je obavezan podatak`
+9.| Empty value for password is provided | 1. User is on registration Page <br/> 2. Provide username of unregistered user <br/> 3. Enter unregistered user email value <br />4. Enter empty value for password <br />5. Enter valid confirmation password <br/ > 6. Check has agreed to send financial receipt checkbox <br /> 7. Click on `Register` button| Verify following error message is displayed: <br/>- `"Lozinka" je obavezan podatak.` <br />- `"Ponovi lozinku" mora biti jednaka sa: "Lozinka"` <br/>`Nepopunjena obavezna polja i nepravilno popunjena polja označena su crvenom bojom.`
+10.| Empty value for confirmation password is provided | 1. User is on registration Page <br/> 2. Provide username of unregistered user <br/> 3. Enter unregistered user email value <br />4. Enter valid password <br />5. Enter valid empty value for in confirmation password <br/> 6. Check has agreed to send financial receipt checkbox <br /> 7. Click on `Register` button| Verify following error message is displayed: <br/>- `"Ponovi lozinku" je obavezan podatak.` <br/>`Nepopunjena obavezna polja i nepravilno popunjena polja označena su crvenom bojom.`
+11.| Provided different password and confirmation password values|  1. User is on registration Page <br/> 2. Provide username of unregistered user <br/> 3. Enter unregistered user email value <br />4. Enter some valid value for password <br />5. Enter different value to confirmation password <br/> 6. Check has agreed to send financial receipt checkbox <br /> 7. Click on `Register` button| Verify following error message is displayed: <br/>- `"Ponovi lozinku" mora biti jednaka sa: "Lozinka"` <br/>`Nepopunjena obavezna polja i nepravilno popunjena polja označena su crvenom bojom.`
+12.| Agreed to get financial Receipt is not checked| 1. User is on registration Page <br/> 2. Provide username of unregistered user <br/> 3. Enter unregistered user email value <br />4. Enter valid value for password <br />5. Enter valid value to confirmation password <br /> 6. Leave has agreed to send financial receipt checkbox <b>unchecked</b> <br /> 7. Click on `Register` button| Verify following message is displayed:.`- Potrebno je dati saglasnost da fiskalne račune dobijate elektronskim putem na mejl adresu navedenu u nalogu.`<br/>`Nepopunjena obavezna polja i nepravilno popunjena polja označena su crvenom bojom.`
+13.| Successful registration| 1. User is on registration Page <br/> 2. Provide username of unregistered user <br/> 3. Enter unregistered user email value <br />4. Enter valid value for password <br />5. Enter valid value to confirmation password <br/> 6. Check has agreed to send financial receipt checkbox <br /> 7. Click on `Register` button| Verify following message is displayed:`Registracija uspešna`
+
+
+<br /><ul style="list-style: none; margin: 0.3em 0px 0px 1.6em; padding: 0px; color: rgb(32, 33, 34); font-family: sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="margin-bottom: 0.1em;"><b><i>MyProfilePage</b></i> covered test scenarios:</li></ul>
+
+
+TC #|TC name | Test steps | Expected result
+-- | -- | -- | --
+1.| User has properly displayed username under header profile icon| 1. Navigate to HaloOglasi home page <br />2. Click `Login` icon <br />3. Provide email of registered user <br />4. Provide password of registered user <br />5. Click on `Login` button <br /> Observe name under Profile Icon | Verify displayed username is proper 
+2.| User has properly displayed username and email under profile menu| 1. User is logged in <br /> 2. Click on the My profile icon <br /> 3. Observe username and email of user in profile menu | Verify profile menu is expanded <br />Verify username is correct <br />Verify email is correct
+2.| User is able to logout| 1. User is logged in <br /> 2. Click on the My profile icon <br /> 3. Click on `logout` button | Verify profile menu is expanded <br />Verify is logout and redirected to Login Page
+
+## Reports
+
+
+
+
+
+
+
